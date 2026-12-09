@@ -13,11 +13,12 @@
 
 ### Interests
 
+- Applied AI.
 - Mobile applications.
 - Desktop applications.
-- Native interop.
-- System & low-level APIs.
+- Native interop. Systems & low-level programming.
 - Multimedia, video/audio playback & parsing.
+- Backend applications.
 - Web applications.
 - Web scraping.
 - Reverse engineering.
